@@ -43,9 +43,3 @@ Rails / Next.js での開発に加え、AIエージェントによる開発プ�
 `Next.js` `TypeScript` `Ruby on Rails` `GraphQL` `PostgreSQL` `Gemini`
 
 [公開デモを開く](https://customer-reliability-platform.vercel.app)（起動に30秒〜1分ほどかかることがあります）
-
-## 📊 GitHub
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ukigumo-shiina3&hide_title=true&theme=nightowl&show_icons=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ukigumo-shiina3&hide_title=true&layout=compact&hide=html,css,dockerfile,shell&theme=nightowl)
