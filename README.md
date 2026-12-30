@@ -40,6 +40,4 @@ Rails / Next.js での開発に加え、AIエージェントによる開発プ�
 - AIが記録を調べて返信の下書きを作り、送信は必ず人が判断
 - 設計で迷った点と選んだ理由を [ADR](https://github.com/ukigumo-shiina3/customer-reliability-platform/tree/main/docs/adr) に記録
 
-`Next.js` `TypeScript` `Ruby on Rails` `GraphQL` `PostgreSQL` `Gemini`
-
 [公開デモを開く](https://customer-reliability-platform.vercel.app)（起動に30秒〜1分ほどかかることがあります）
