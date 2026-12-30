@@ -5,8 +5,6 @@
 業務部門と開発をつなぐフルスタックエンジニアです。  
 Rails / Next.js での開発に加え、AIエージェントによる開発プロセスの自動化と、本番環境の調査・改善に取り組んでいます。
 
-[![Zenn](https://img.shields.io/badge/Zenn-021627?style=for-the-badge&logo=zenn&logoColor=3EA8FF)](https://zenn.dev/ukigumo_shiina3)
-
 ## 🛠 Skills
 
 **Full Stack**  
@@ -26,7 +24,7 @@ Rails / Next.js での開発に加え、AIエージェントによる開発プ�
 **Reliability**  
 ![Datadog](https://img.shields.io/badge/Datadog-021627?style=for-the-badge&logo=datadog&logoColor=white)
 ![Sentry](https://img.shields.io/badge/Sentry-021627?style=for-the-badge&logo=sentry&logoColor=white)
-![RSpec](https://img.shields.io/badge/RSpec-021627?style=for-the-badge)
+![RSpec](./assets/rspec.svg)
 
 **Infrastructure**  
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-021627?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
