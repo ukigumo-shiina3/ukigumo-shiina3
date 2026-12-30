@@ -17,7 +17,7 @@ Rails / Next.js での開発に加え、AIエージェントによる開発プ�
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-021627?style=for-the-badge&logo=postgresql&logoColor=4169E1)
 
 **AI & Automation**  
-![Devin](https://img.shields.io/badge/Devin-021627?style=for-the-badge)
+![Devin](./assets/devin.svg)
 ![Gemini](https://img.shields.io/badge/Gemini-021627?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-021627?style=for-the-badge&logo=githubactions&logoColor=2088FF)
 
